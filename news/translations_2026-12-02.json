@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "hn": [
+    "NSAは量子耐性暗号への即座の移行を推奨",
+    "CellGemma – 新しいがん治療法の発見を加速するために構築されたモデル",
+    "NSA勧告をどう考えるか",
+    "AppleがWarren Buffettをホームページで追悼",
+    "フリーランスWeb開発の終わり",
+    "NvidiaがSpaceXと提携して宇宙にデータセンターを打ち上げ",
+    "AnthropicとOpenAIは非公開の内部モデルを公開すべき",
+    "Amber Eye: Slay the Spireエンジンがトップレベルのプレイに近づく",
+    "Zigが浮動小数点パーサー/フォーマッターを改善",
+    "1分未満のCI",
+    "Truss: エージェント作成ソフトウェア向けに最適化されたプログラミング言語",
+    "AI採用は組織設計の問題",
+    "OpenSSH量子耐性暗号",
+    "NPMが9月に月間1T ダウンロードを突破",
+    "Goへの道: Goのガベージコレクタの進化",
+    "量子耐性WireGuard、WireGuard v2、継続的なAI発見など",
+    "Show HN: ステム抽出とNAMリグを備えたオープンソースギター練習スタジオ",
+    "Rights Monster: AIの人格化に関する法律的、倫理的、科学的問題"
+  ],
+  "apple": [
+    "App Store Award ファイナリストを発表",
+    "アプリ、App内課金、サブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、Full Disk Accessの更新",
+    "Swift Student Challenge 2027を発表",
+    "Hello Developer: 2026年11月",
+    "利用可能になりました: サブスクリプション向けリテンションメッセージ",
+    "Siri AIがすべての開発者に利用可能に",
+    "最新ベータリリースで準備を整えよう",
+    "近日登場: App Store Connectの新しい年齢区分コンテンツ記述子",
+    "iOS および iPadOS の App Store 台湾ストアフロントの調整"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでのスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AI開発向けのVM対応環境",
+    "Device StreamingとAndroidスキル - Android CLIで利用可能に",
+    "InstagramダイレクトエンジニアがJetpack ComposeでAIネイティブUI アーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "あなたのやり方で構築：Android Studioで任意のAIエージェントを選択",
+    "適応的開発でGooglebookにアプリをローンチ"
+  ],
+  "9to5mac": [
+    "iOS 27.2、自撮りを使用した新しい年齢確認機能を追加",
+    "iPhoneデュオの修理、ディスプレイの供給不足などにより減速（レポート）",
+    "Appleがセキュリティ調査後、偽のMeta Ads Managerアプリ19個をApp Storeから削除",
+    "OtterBoxのサイバーウィーク買い一つ得一つセール中、2番目のiPhoneケースが無料",
+    "Appleが保護者向けアクセシビリティ機能をハイライトした新しい広告を公開",
+    "Grok Bot、ChatGPTとClaudeに並んで小規模ビジネスオーナーをターゲットに",
+    "iOS 27、この新しい設定でApple Mailに便利なアップグレードを提供",
+    "AppleのHomeView、バージョン27.2.2への新しいソフトウェアアップデートを実施",
+    "Appleが AIエージェントを通じた製品販売方法を探索中（レポート）",
+    "tvOS 27.3、Apple TV 4Kに3つの新機能を追加"
+  ],
+  "9to5google": [
+    "Googleが世界中でGemini Tasksの無料アクセスを展開",
+    "週半ばのAndroidアプリセールと無料アプリ：Don Starve Shipwrecked、Barnard's Star、Dungeon Merge!など",
+    "Android 17年12月アップデートがPixel向け8つの修正とともに展開開始",
+    "Google Calculator 10.0がAndroidの通貨・単位換算機能のロールアウトを開始",
+    "GoogleがGemini Live、Android XR、その他を搭載するGemini 4 Liveを発表",
+    "GoogleがTap to Shareに対応するAndroid端末リストを確認、Samsung端末はまだ対応なし",
+    "セール：Galaxy Fold 8が$450割引＋無料Buds、Pixelsnap Standが$24、Pixel Watch 5が$115割引、Lenovo Idea Tabが$110割引など",
+    "Robloxが今やGoogle Chromeでベータ版として再生可能に、インストール不要",
+    "Google Nest Doorbell が季節限定の冬用着信音をロールアウト – 今年の新機能[ギャラリー]",
+    "OpenAIがChatGPT Dotsをヨーロッパに拡大、新機能も追加"
+  ]
+}
