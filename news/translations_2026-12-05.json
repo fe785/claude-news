@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "hn": [
+    "AIは、NSAが2015年以来知っていた暗号化攻撃を再発見したのか？",
+    "生成型AI後の知的負債",
+    "CleanYourTV: Android TVとGoogle TVから広告とブロートウェアを削除",
+    "私のOpenAI Dotが私に頼まれずに発見を行った",
+    "どのような三位一体説の異端に陥ったのか？",
+    "Claudeは依然として古いジェイルブレイク攻撃に引っかかる",
+    "トラック衝突で稀少本が破壊され、オークランドの男性の将来が一変",
+    "P-256、ED25519、Curve25519を使用してSSHおよびPGPキーを検索およびアップグレードする方法",
+    "次章：Thunderbird Technologies Corporation",
+    "OpenAI：滑らかな4次元ポアンカレ予想が反証される[pdf]",
+    "OpenAIの行列乗算論文がコンピュータサイエンスのより難しい問題を解決",
+    "Tinybrowser：ブラウザ内で直接実行されるブラウザ",
+    "GitとSSHのPQCを有効にしたときに何が壊れたか",
+    "Make Me a Million-Bench：AIが現実世界で企業を構築するベンチマーク",
+    "BetterSPICE：無料のオープンソースSPICE回路シミュレータ",
+    "Denoの終焉",
+    "Z86の構築：FPGAに実装したアウトオブオーダーx86 CPUからの教訓",
+    "Pipedreamサイバーセキュリティインシデント",
+    "IceCube中性子素粒子観測所",
+    "NSA、NIST、および耐量子暗号"
+  ],
+  "apple": [
+    "App Store Award受賞者発表",
+    "アプリ、App内課金、サブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、フルディスクアクセスの更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月号",
+    "利用可能になりました: サブスクリプション向けリテンションメッセージ",
+    "Siri AIが全デベロッパーに開放",
+    "最新ベータリリースで準備を整えよう",
+    "近日対応: App Store Connectの新しい年齢区分コンテンツ記述子",
+    "iOS・iPadOSのApp StoreのTaiwan storefront調整"
+  ],
+  "android": [
+    "Android Developers Blogが移転しました",
+    "Google Playでのスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "デバイスストリーミングとAndroidスキルがAndroid CLIで利用可能に",
+    "InstagramダイレクトエンジニアがJetpack ComposeでAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "自分のやり方で構築：Android Studioで選択した任意のAIエージェントを使用",
+    "適応型開発でGooglebookにアプリをローンチ"
+  ],
+  "9to5mac": [
+    "Apple TVが15のクリティクス・チョイス・アワード・ノミネーションを獲得、コメディが主導",
+    "9to5Mac Overtime 093: プロフェッショナルに任せることの価値について",
+    "9to5Mac Daily: 2026年12月4日 – Appleのエージェンティック計画など",
+    "AppleCare+ for Macが複数の価格引き上げ、ただし一部プランは値下げ",
+    "Tim CookがAppleの米国チップ生産を称賛、TSMCがアリゾナ拡張の起工式を実施",
+    "3つの新しいApple Home Collectionアクセサリーが注文可能に",
+    "Apple TVが2027年の充実したTV番組ラインアップを発表、今後の配信予定",
+    "Grok Botが最新アップデートでApple Healthとの統合を追加",
+    "CarPlayが珍しいカテゴリーの新しいアプリを追加",
+    "WhatsAppがセキュリティ脅威が続く中、iPhoneユーザーにiOSの更新を促促している"
+  ],
+  "9to5google": [
+    "Gemini 4 Neoが使用量を「過去最高」に押し上げ、Sundar Pichai語る",
+    "Android 18がPixelロック画面ショートカット、通知バッジをアップグレード準備中、未リリース[ギャラリー]",
+    "Pixelated 128：Googleの Pixel Tagの徹底解説",
+    "Google PixelにAndroid 18 Betaをインストールする方法",
+    "Google Health 5.14アップデートがロールアウト、検索機能と「Today」アップデート搭載",
+    "Google、Pixelに向けAndroid 18 Beta 1をロールアウト",
+    "金曜日の最高のAndroidアプリのセール＆無料配布：Knight Bewitched、Northgard、Don't Starveほか",
+    "セール：Galaxy Z Fold 8が1,340ドルから、Galaxy Tab S12 + 無料50インチTV、Pixel Buds Pro 2最大100ドルオフほか",
+    "Meta眼鏡での通話が機能していない、どうやら既知のバグらしい",
+    "Galaxy Z Fold 8が最大750ドルオフ、ブラックフライデーセール対象外の場合は400ドルクレジット付き"
+  ]
+}
