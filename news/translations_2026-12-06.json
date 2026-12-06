@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "hn": [
+    "AnthropicとOpenAIによる暗号技術の最近の進展に関する共同声明",
+    "Mistral Vibe：大規模なコードベース向けのコーディングエージェント",
+    "OpenBridge：産業用UIの現代的な標準",
+    "エージェントメモリの苦い教訓",
+    "第3のモバイルOS選択肢の必要性",
+    "DKIMは不運な時期に導入された；またはCVE-2008-0166の20年",
+    "MAI Transcribe 2.5：音声認識の新しい時代",
+    "ClaudeにドローンとA$100分の指示を与えてみた",
+    "オープン音楽理論",
+    "ストックの4 MBのMacintosh PlusでLinux 7.3を実行",
+    "Gaiaが20億個の星を観測した銀河系とその先のマップを発表",
+    "Plato's Key：回転とグローバルスケールでLLMが他者の表現を使用可能に",
+    "無制限SVG Works：ビジュアルワールドをSVGに投影",
+    "OpenSSHが複合ML-DSA 87 / ECDSA p384に対応",
+    "2光子メソスコープ",
+    "実用的な量子セーフなビットコイン",
+    "マネージャーをAIに置き換える時が来たか？",
+    "Pioneer Head Unitアニメーション",
+    "Ed25519置換と量子セキュアPolyprotoに関する声明",
+    "Minisign 2がリリース"
+  ],
+  "apple": [
+    "App Store Award受賞者が発表されました",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格の更新",
+    "macOSの「Device Control」「Data Access」と「Full Disk Access」の更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けリテンション通知が利用可能に",
+    "Siri AIが全開発者に向けてオープン化",
+    "最新ベータリリースで準備を整えよう",
+    "予定: App Store Connectの新しい年齢区分コンテンツ記述子",
+    "iOS/iPadOSのApp Store台湾ストアフロントの調整"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでのスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに提供",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "Device StreamingとAndroidスキルがAndroid CLIで利用可能に",
+    "InstagramダイレクトエンジニアがJetpack ComposeでAI-ネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "自分のやり方で構築：Android Studioで任意のAIエージェントを選択して使用",
+    "適応型開発でGooglebookにアプリをローンチ"
+  ],
+  "9to5mac": [
+    "HomeViewは優れているが、ウィジェットには改善の余地がある",
+    "Appleが2026年の大きな成果を締めくくり、来年初めの予定が明らかに",
+    "Security Bite Podcast: Macの数年来最大のプライバシー変更を解説",
+    "データブローカーがあなたの家族の詳細情報を詐欺師に売却。その対策方法",
+    "Apple @ Work: Clarisが FileMakerにAIエージェントをもたらす、ほとんどの企業が実際にAIを活用する方法",
+    "ウィークエンドAppleセール: AirPods 5が99ドルの過去最低、Silver (RED) Max 2が100ドル割引、MacBook Airが400ドル割引、ほか",
+    "Apple TVが15部門のクリティクス・チョイス・アワード・ノミネートを獲得、コメディが主導",
+    "9to5Mac Overtime 093: プロに任せることの価値について",
+    "9to5Mac Daily: 2026年12月4日 – Appleのエージェント計画、ほか",
+    "Mac向けAppleCare+が複数の値上げ、ただし一部プランは値下げに"
+  ],
+  "9to5google": [
+    "Google Antigravityがgeminiクォータをリセット、リモートエージェントをアップグレード、ユーザー数500万人に達成",
+    "Gemini 4 Neonが利用率を「過去最高」に押し上げ、Sundar Pichai発表",
+    "Android 18がPixelロック画面ショートカット、通知バッジをアップグレード準備中、未リリース[ギャラリー]",
+    "Pixelated 128:GoogleのPixel Tagを徹底解説",
+    "Google PixelにAndroid 18ベータ版をインストールする方法",
+    "Google Health 5.14アップデートが配信開始、検索機能と「Today」更新を追加",
+    "GoogleがPixel向けAndroid 18ベータ1を配信開始",
+    "金曜日の厳選Androidアプリセール&無料配布:Knight Bewitched、Northgard、Don't Starveなど",
+    "セール:Galaxy Z Fold 8が$1,340から、Galaxy Tab S12 + 50インチTV無料、Pixel Buds Pro 2最大$100オフなど",
+    "Meta Glassesでの通話が機能していない、既知バグのようだ"
+  ]
+}
