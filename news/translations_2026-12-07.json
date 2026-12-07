@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "hn": [
+    "オープンソースモデルを数学者向けの信頼性の高い研究アシスタントにする",
+    "LutnickがNvidia捜査に過度に干渉、副官らがFBIに通報",
+    "エージェントメモリに対する苦い教訓",
+    "チューリッヒの法律事務所の窓の暗号文を解く",
+    "私は突然ココナッツウォーターを気にかけるようになった",
+    "Pelican Ride – 自転車に乗った3D ASCIIペリカン、単一の<pre>でレンダリング",
+    "匿名のLean証明：特異点解消の証明",
+    "Intelが複数のCPU世代にわたるハイパースレッド化の欠陥を確認",
+    "NSA、AI駆動型暗号化作業の制限を検討",
+    "楕円曲線をどこまで速く破ることができるか？",
+    "MediaTek MT7601U USB WiFiカード用のオープンソースファームウェア",
+    "Google MedGemma 2を使ってMacで100%ローカル家庭医療コンパニオンを構築する",
+    "決して破ってはいけないハードウェア設計ルール",
+    "LessWrongコーパスを使ったPangram報奨金の請求に$715を費やした",
+    "Show HN: ドイツ軍エニグママシン解説",
+    "FreeCAD 26.3リリース、年3回のリリースへ移行",
+    "ソフトウェア業界は存在しなくなったケイパビリティギャップの上に構築されていた",
+    "ソベリン・エージェント：制御の不可逆的喪失への道",
+    "訪問済みリンクは紫色",
+    "決して移動しないArraylist"
+  ],
+  "apple": [
+    "App Store Award受賞者が発表されました",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、フルディスクアクセスの更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月号",
+    "サブスクリプション向けリテンションメッセージが利用可能になりました",
+    "Siri AIがすべての開発者に開放されました",
+    "最新ベータリリースで準備を整えましょう",
+    "近日公開: App Store Connectの新しい年齢区分コンテンツ記述子",
+    "iOS/iPadOSのApp StoreのTaiwan ストアフロントの調整"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでのスマートな検出、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "デバイスストリーミングとAndroidスキル - Android CLIで利用可能",
+    "Instagram DirectのエンジニアがJetpack Composeを使用したAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "自分のやり方で構築：Android Studioで選択したAIエージェントを使用",
+    "適応型開発でGooglebookにアプリをデプロイ"
+  ],
+  "9to5mac": [
+    "Appleが新しい人工革素材を開発、TechWovenに代わる：報道",
+    "Apple Watch SE 3 vs Series 12：今年のホリデーシーズンどちらを買うべき？",
+    "AirPods Pro 3が$149に値下げ（$100オフ）、AirPods 5はさらに安い$89に",
+    "インディーアプリスポットライト：『Streamlined』がiPhoneに欲しかった機能を追加",
+    "HomeViewは素晴らしいが、ウィジェットに改善の余地あり",
+    "Appleが2026年の大きな成果を締めくくる、来年初めの予定はこれ",
+    "Security Biteポッドキャスト：Macの数年ぶりの大きなプライバシー変更について詳解",
+    "データブローカーがあなたの家族の情報を詐欺師に売却。その対策方法",
+    "Apple @ Work：Clarisがセスアイエージェントを FileMakerに導入、それが実際のビジネスでのAI活用方法",
+    "ウィークエンドAppleセール：AirPods 5が$89の過去最安値、Silver (RED) Max 2が$100オフ、MacBook Airが$400オフなど"
+  ],
+  "9to5google": [
+    "Gemini 4 Neonが大ヒット、AI時代が深刻なセキュリティ脅威の可能性を招く",
+    "Google Antigravityが Gemini クォータをリセット＆リモートエージェントをアップグレード、ユーザー数は500万人に",
+    "Gemini 4 Neon が利用率を過去最高に押し上げ、Sundar Pichai が語る",
+    "Android 18 は Pixel ロック画面ショートカット、通知バッジをアップグレード準備中、未だ実装なし [ギャラリー]",
+    "Pixelated 128：Google の Pixel Tag を徹底解説",
+    "Google Pixel に Android 18 ベータ版をインストールする方法",
+    "Google Health 5.14 アップデート配信、検索機能と「Today」の更新が追加",
+    "Google が Pixel 向け Android 18 ベータ 1 を配信開始",
+    "金曜日のベストAndroidアプリセール＆無料配信：Knight Bewitched、Northgard、Don't Starve など",
+    "セール：Galaxy Z Fold 8 が 1,340ドルから、Galaxy Tab S12 + 無料 50インチテレビ、Pixel Buds Pro 2 が最大100ドルオフ など"
+  ]
+}
