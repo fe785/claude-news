@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "hn": [
+    "Linux カーネル 4.11 以降で、非特権ユーザーが TCP ポートをハイジャック可能",
+    "彼らはフィールドで vibe coding を行っている",
+    "小さな親切はあなたが思うより重要（2023年）",
+    "Cohere Transcribe 2: オープンウェイト音声認識",
+    "Show HN: 3ドルのシャツにある死んだ Microsoft URL を見つけて登録した",
+    "Alpöge が ABC、Vojta、その他の主要数論予想の証明を主張",
+    "21年前の Linux カーネルの欠陥が細工された IPv6 パケット経由のファイアウォール回避を可能に",
+    "Allstate CEO：広範な技術障害は「必要」で「意図的」だと述べる",
+    "Zoom のカスタムビデオコーデックでゼロデイ RCE を発見",
+    "Neural Deformable Optimizer：布シミュレーション用の学習型反復ソルバー",
+    "レーシングゲームでリアルトラックが高くなりすぎている",
+    "R での Wikipedia ページビュー：統計記事が4年間で50%以上の読者を喪失",
+    "Jeveration：凍結ビジョン言語モデル → 512px 画像を1つの決定として",
+    "Chrome プリレンダリングは奇妙"
+  ],
+  "apple": [
+    "App Store Award受賞者が発表される",
+    "アプリ、App内課金、およびサブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、およびフルディスクアクセスの更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けリテンションメッセージが利用可能になりました",
+    "Siri AIがすべての開発者に公開されました",
+    "最新ベータリリースで準備を整える",
+    "予定: App Store ConnectのAge Ratingコンテンツ記述子が新しくなります",
+    "iOSおよびiPadOSのApp Store台湾ストアフロントの調整"
+  ],
+  "android": [
+    "Android Developers ブログが移転",
+    "Google Play での スマートなディスカバリー、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルを Android 開発者向けに提供",
+    "Googlebook Linux Terminal Preview の紹介：AI と開発のための VM バックアップ環境",
+    "デバイスストリーミングと Android スキルが Android CLI で利用可能に",
+    "Instagram Direct のエンジニアが Jetpack Compose で AI ネイティブ UI アーキテクチャを構築し、エージェントセッションあたりのトークンコストを 33% 削減",
+    "Google Play での成長推進：サブスクリプションの次の時代",
+    "インテリジェントな Android アプリを構築：アプリ内エージェントワークフロー",
+    "自分のやり方で構築：Android Studio で任意の AI エージェントを選択可能",
+    "Googlebook にアプリをリリース：適応型開発を活用"
+  ],
+  "9to5mac": [
+    "WhatsAppがチャネル管理者向けの新しい分析ツールをテスト中",
+    "Apple元幹部がLaurene Powell Jobsの気候財団のCEOに就任",
+    "Xboxが新規アカウント登録時のApple Accountサポートを発表",
+    "Vibeコーディングプラットフォーム「Anything」がシャットダウン、ホストされたアプリは間もなくオフラインに",
+    "9to5Mac Daily: 2026年12月7日 – iPhoneアクセサリーと新製品の噂",
+    "iOS 27.3がiPhone Duoに4つの新しい機能を追加",
+    "The New York Timesが3億3000万ドルでLetterboxdを買収",
+    "ニューハンプシャー州、録音同意問題によりApple Watch AI機能を審査中",
+    "CarPlayの拡大するAIアプリラインアップにMuseが追加",
+    "Raycastがウェブサイトとお使いのMac全体でタスク自動化を実現"
+  ],
+  "9to5google": [
+    "GoogleがPixel 6とPixel 6 Proを最終アップデートに伴い正式にサポート終了",
+    "Android 12月2026年のGoogle System Updatesの新機能",
+    "Xreal AuraのAndroid XR眼鏡に付属する旅行用ケースが完璧な仕上げ",
+    "月曜のAndroidアプリセールとフリービー: Rogue Gambit、Three Kingdoms World Conquest、他",
+    "Google Voiceが最新アップデートでRCSサポートを拡大継続",
+    "Samsung Galaxy Watch 9がホリデーシーズン前に$254に値下げ、特典付き",
+    "「旧型」Galaxy端末はより割安; 購入すべきモデルはこれ",
+    "Galaxy S27リークがUltraの控えめな価格上昇を示唆、無印モデルは据え置き",
+    "GoogleがFitbit Edge 12月2026年の大型アップデートをロールアウト",
+    "GoogleのPixelsnap Qi2磁気充電器がワイルドセールで50%以上値下げ"
+  ]
+}
