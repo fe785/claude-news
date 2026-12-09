@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "hn": [
+    "Nano Banana 3",
+    "Donald Knuthの講演「Claude and The Art of Computer Programming」について",
+    "AI状況2026",
+    "Vega",
+    "ローカルLLM開発がここにある？",
+    "Anneal – Lean 4でのRustプログラムの形式検証",
+    "暗号化されたハート叫び：暗号研究のためのLLM使用制限は悪い",
+    "Cloudflare CLI (cf) 1.0が一般利用可能になりました",
+    "反AI動機について興味がある",
+    "大手製薬企業がなぜ抗生物質の開発を放棄したのか",
+    "ChromeがP-256からハイブリッド耐量子MLDSAおよびP-256への設定署名を切り替え",
+    "Kodakがマイクロフィルムを長期記録保存のために復活させる",
+    "シェーダー数学の10つのレベル",
+    "日本で初めてラピスラズリが新潟で発見される",
+    "ネットワークスイッチASICチップの構築",
+    "Intel 8087チップ：対数アルゴリズム",
+    "Daemonless.io：160以上のネイティブFreeBSD OCIコンテナ",
+    "私たちは皆プレイ可能キャラクターです",
+    "良きサマリア人プログラマーの告白"
+  ],
+  "apple": [
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者発表",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格のアップデート",
+    "macOSのDevice ControlとData Access、およびFull Disk Accessのアップデート",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けリテンションメッセージが利用可能に",
+    "Siri AIがすべての開発者に開放",
+    "最新ベータリリースで準備を整える",
+    "近日対応: App Store Connectの新しい年齢区分コンテンツ記述子"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "Device StreamingとAndroidスキルがAndroid CLIで利用可能に",
+    "InstagramダイレクトエンジニアがJetpack ComposeでAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェンティックワークフロー",
+    "あなたのやり方で構築：Android Studioで任意のAIエージェントを使用",
+    "適応型開発でアプリをGooglebookに配置"
+  ],
+  "9to5mac": [
+    "iOS 27 はiPhone上のApple Payに大きな変更をもたらす",
+    "Apple、Apple TV、Apple Music、App Storeなどに影響する進行中の障害を確認 [U]",
+    "9to5Mac Daily: 2026年12月8日 – iOS 27.3 RC、HomeView更新",
+    "Apple TV、子ども向けおよびファミリー向けプログラミングで32のエミー賞にノミネート",
+    "Appleの実験的AIモデルにより、ユーザーは生成中のビデオと対話可能に",
+    "OpenAI、ChatGPT DotsのDotmailメールアドレスをロールアウト、設定方法をご紹介",
+    "NASAの美しい新型Romanテレスコープ壁紙をAppleデバイス向けにダウンロード",
+    "Firefoxが無料の組み込みVPNをiOSに拡大、アカウント不要",
+    "Apple Intelligenceがios 27で20個以上の新機能を搭載、完全リストはこちら",
+    "macOS 27.3 RCが新しいプライバシーLive Activityにさらなる変更を加える"
+  ],
+  "9to5google": [
+    "Pixel 11 Pro XLの過去最低価格は1TBモデルも対象",
+    "Batman Arkham Shadowの開発チームが復帰、VRゲームショーケースから20以上の発表",
+    "Galaxy S26 Ultraにはノマドのレザーケースが登場、さらに続々登場予定",
+    "本日のAndroidアプリのセールと無料配信：Grand Theft Auto Vice City、Drinking Game、他多数",
+    "Samsung Galaxy Watch 8 44mmが207ドルに値下げ、家電処分セールで実施中",
+    "Android用Gemini Notebookがニューラル表現力設計に刷新、「Comics」生成機能追加",
+    "Android Autoウィジェットが多くのドライバーで利用不可、Android 17以上が必須",
+    "GoogleがAirDrop対応をAndroidに拡大、70以上のデバイスで利用可能に",
+    "GoogleがNano Banana 3をロールアウト、精密操作機能搭載、新しいGeminiアプリ画像エディタ",
+    "セール情報：Galaxy Z Fold 8が最大612ドル割引、Amazon Android Alexaタブレットが過去最安値の130ドルで復帰、Pixel、Anker他多数"
+  ]
+}
