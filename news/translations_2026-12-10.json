@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "hn": [
+    "インターネットには新しいセキュリティが必要。NSAに解析させるな",
+    "GitHub Sponsorsが1000ドルの寄付に対して1000ドルの手数料を徴収",
+    "Cloudflareが1.1.1.1をベルギームから撤退することを余儀なくされる",
+    "Olo – BeOS精神に基づくLinux向けデスクトップ全体",
+    "iOSをAndroid上でアプリケーションとして実行",
+    "デンマークの非営利Facebookオルタナティブが2年目標をわずか2日で達成",
+    "Metaの統一脳モデル：5つの脳デバイス対応のエンコーダー、113時間分のデータ",
+    "RAMpocalypseを乗り切る：Linux上のswap、zram、zswap",
+    "Fortinet、FortiManagerの認証バイパス脆弱性が実際に悪用されていることを確認（CVSS 9.6）",
+    "Vevoが営業終了、ただしMVは残される",
+    "Qwen-SVG",
+    "Toaster – 再生中の何でもをライブStrudelコードに変換",
+    "Appleが端末支払い未納でiPhoneアプリをロックするテストを実施",
+    "FLITで盗まれた電動自転車を回収する方法",
+    "Raspberry Pi 5がRAMへのサスペンド機能に対応",
+    "PostgreSQLの同期レプリケーションが3倍のコストを要する必要がない理由",
+    "ゲーム内での乗り物のプログラミング",
+    "目玉焼きの引用方法",
+    "ジェネリック医薬品の名前はどこから来たのか？シカゴの2人の女性からだ",
+    "AlphaFold Kinome：細胞内部配線のマッピング"
+  ],
+  "apple": [
+    "Hello Developer: 2026年12月",
+    "App Storeアワード受賞者発表",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格のアップデート",
+    "macOSのデバイスコントロール、データアクセス、フルディスクアクセスのアップデート",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けリテンションメッセージが利用可能に",
+    "Siri AIが全開発者向けにオープン",
+    "最新ベータ版リリースで準備しよう",
+    "近日公開: App Store Connectの新しい年齢区分コンテンツディスクリプタ"
+  ],
+  "android": [
+    "Android Developers ブログが移転します",
+    "Google Play でのスマートな発見、より深いエンゲージメント、ビジネス成長を促進する新しい方法",
+    "最新のフロンティアモデルを Android 開発者向けに提供開始",
+    "Googlebook Linux Terminal Preview の紹介：AI と開発向けの VM ベースの環境",
+    "Device Streaming と Android スキル - Android CLI で利用可能に",
+    "Instagram Direct エンジニアが Jetpack Compose で AI ネイティブ UI アーキテクチャを構築し、エージェントセッションあたりのトークンコストを 33% 削減",
+    "Google Play での成長促進：サブスクリプションの次の時代",
+    "インテリジェント Android アプリを構築：アプリ内エージェンティック ワークフロー",
+    "あなたのやり方で構築：Android Studio で任意の AI エージェントを選択して使用",
+    "適応開発で Googlebook にアプリをリリース"
+  ],
+  "9to5mac": [
+    "Facebook、Microsoft 365、Yahoo等で不具合発生",
+    "Siriの共同創業者、AIエージェントがショッピングで最適な取引を確保することを望む",
+    "サプライチェーンレポートが来年の4つのiPhone Proモデルの登場を主張",
+    "SmartGym 8.2がYear in Reviewの完全リデザイン版をロールアウト",
+    "Amazonが早期の噂の後、Alexaスマートフォンの可能性を示唆",
+    "T-Mobileが一部の条件付きで新型iPhoneへの早期アップグレードを提供",
+    "iPhoneで最近気に入っているMessagesの5つの機能",
+    "Apple Mapsが世界中の多くの場所にLook AroundとFlyoverを拡張",
+    "OpenAIが通話を避ける人向けのChatGPT機能をテスト中",
+    "裁判官がOpenAI訴訟で元Apple幹部に600ファイルの対応方法の再検討を命令"
+  ],
+  "9to5google": [
+    "Viture Cyberpunk: Edgerunners 2 XRグラスが計算ユニットなしで6DoFに対応",
+    "Android XRオーディオグラス レビュー：ディスプレイなしでも問題なし",
+    "「Gemini Lab」がBest Buyに登場、Pixel、Samsung、Googlebook など対応",
+    "Pixel Camera 11.3が「クイックアクセス」スライダーの再設計とLaunchモードをロールアウト [U]",
+    "Gemini Notebookが Gemini 4にアップグレード、ウェブ検索を完全に無効化できるトグル機能",
+    "GoogleがAI Ultraサブスクライバーに他のコーディングエージェント内でGemini 4を使用させる",
+    "GoogleがMessagesアプリとPhoneアプリのAndroidスキャム検出についてのフィードバックを募集",
+    "Google Homeの新しいアップデートが「ライブ動画が利用できません」エラーを修正、Geminiがあなたの犬の名前を覚えられるように",
+    "週中のAndroidアプリディール＆無料配信：Ticket to Ride、Earthlings Beware、Lanternfall ほか",
+    "Nothing Phone (3)が最新のAndroidスマートフォンとしてAirDrop対応を獲得"
+  ]
+}
