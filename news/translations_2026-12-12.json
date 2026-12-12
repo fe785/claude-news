@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "hn": [
+    "GPT-6.3 Astra",
+    "ポータブルMarkdown - PDF の代替案",
+    "JankがClojureNativeに名称変更",
+    "外交官が世界をどう見ているのか",
+    "科学論文における未報告の乱数生成の検出",
+    "検索のすり替え：AIが自分の主張を証明するために研究を操作",
+    "Cosmopolitan v5.0",
+    "Show HN: 子どもたちのためにレトロゲーム機を自作した",
+    "TRACE法についてのメモ",
+    "8 Gb/s インターネットのために自宅ネットワークを 10 Gb/s にアップグレードした",
+    "Apple Store 従業員が顧客の同意なく自動更新トライアルに登録",
+    "Show HN: ピアツーピア「インターネット」の構築",
+    "昔のインターネットとはなんだったのか、そしてなぜそれはより優れていたのか",
+    "LakeFSがMLPerfストレージでAmazon S3のMountpointを上回る性能を発揮",
+    "Phosphor3D (1996年のようにHTML5で3Dをレンダリング)",
+    "優れたアイデアの沼",
+    "スケールする定理",
+    "どのUK都市が家賃後に最も金銭を残すか",
+    "Show HN: Egron、Little Snitch の精神に基づくオープンソースmacOSファイアウォール",
+    "球面のトポロジーとホモトピー群"
+  ],
+  "apple": [
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者発表",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、フルディスクアクセスの更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けリテンションメッセージが利用可能に",
+    "Siri AIがすべての開発者向けにオープン化",
+    "最新ベータリリースで準備を整える",
+    "近日対応: App Store Connectの新しい年齢区分コンテンツ記述子"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "Device StreamingとAndroidスキル - Android CLIで利用可能",
+    "Instagramの Direct engineersがJetpack ComposeでAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリの構築：アプリ内エージェント型ワークフロー",
+    "自分のやり方で構築：Android Studioで任意のAIエージェントを使用",
+    "アダプティブ開発でアプリをGooglebookにローンチ"
+  ],
+  "9to5mac": [
+    "Apple @ Work: AI が Apple デバイス管理に登場する、他の全てのものと同じ方法で",
+    "Apple のホリデー週末セール: AirPods Pro 3 が $100 割引、Silver (RED) が $130 割引、MacBook が $400 以上割引など、$15 からさらにお得",
+    "Apple Pay で Domino's のピザが 35% オフ、今週末はさらにお得",
+    "今週末、Apple TV で『チャーリー・ブラウンのクリスマス』を無料で視聴する方法",
+    "Huawei の Apple Watch Air に対するテイク、全体を見るまでは素晴らしく見える",
+    "WhatsApp が長く要望されていたメディア共有機能に取り組んでいる",
+    "Apple が AirPods の新しいカスタム EQ 機能がシンプルである理由を説明",
+    "この macOS の 1 つの設定により、ダウンロードフォルダが格段にすっきりした",
+    "iOS 27.3 が来週ローンチ: 私の 3 つのお気に入りの新機能は以下の通り",
+    "Strava が年間フィットネスまとめを新しいインサイト、コレクタブルカードなどでリニューアル"
+  ],
+  "9to5google": [
+    "Rokidカラーグラスが、Meta Ray-BanディスプレイとEven Realities G2の最高のアイデアをチャネル化",
+    "MagSafeアクセサリーは簡単に外れてしまうが、このQuad Lockモバイルバッテリーがその問題を解決しているようだ",
+    "iPhone Duoが折りたたみケースの問題を修正した可能性があり、Android端末も参考にしてほしい",
+    "YouTube Musicの「再生中」デザインがリニューアル、Androidで歌詞スプリットビューを追加",
+    "Googleが言う：Android Autoのリデザインを使うにはこれらのアップデートが必要、ウィジェットはまだ未対応",
+    "GoogleがPixel向けAndroid 17 QPR3 Beta 5.1をロールアウト",
+    "Motorolaの次期イヤフォンは小型カメラを搭載予定、リークで判明",
+    "セール：Google Home Speaker $80、Galaxy Z Fold 8が最大$610割引、ASUS Googlebook $400割引、Nothing、その他",
+    "Google Home Speakerが今年最後の販売を開始",
+    "Google Messagesが「グループチャットはRCS必須」と表示、ただしMMSは廃止されない"
+  ]
+}
