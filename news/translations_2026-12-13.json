@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "hn": [
+    "アルツハイマー病論文で再利用された画像を発見",
+    "abc予想 [pdf]",
+    "拡張リーマン予想",
+    "猫をなでるシミュレーター",
+    "TableTop-Beamer: テーブルトップボードゲーム用の大気投影マッピング",
+    "PWAのインストールが大幅に簡単になった",
+    "メモリセーフなCおよびC++、コンパイル時にチェック",
+    "電磁ノイズ注入によるスマートホームデバイスファームウェアの抽出",
+    "RScode: Rustで書かれたVSCodeクローン",
+    "S-Transistorsがグラフェントランジスタで99.86%のパイロットライン基板良率を報告",
+    "消えていくホワイトクリスマス",
+    "Oxford Handbooks",
+    "エンジニアリング素材が極度な熱環境下で肌を最大12°C冷却",
+    "CertiRocq検証済みコンパイラ",
+    "eBPFおよびDwarfを使用したPostgSQL本番ビルドのトレーシング",
+    "500件のマージされた修正から構築されたパッチング再生手順",
+    "医療費が米国民を圧迫する中、医療CEOが43億ドルを手にする",
+    "GradScalerの崩壊: フィルタリングされたNaN勾配がNaN重みになった仕組み",
+    "危機に瀕している元素の周期表"
+  ],
+  "apple": [
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者を発表",
+    "アプリ、アプリ内課金、およびサブスクリプションの税金と価格のアップデート",
+    "macOSのDevice ControlとData Access、およびFull Disk Accessのアップデート",
+    "Swift Student Challenge 2027を発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプションの保持メッセージが利用可能に",
+    "Siri AIがすべての開発者に向けて公開",
+    "最新ベータリリースで準備を整える",
+    "近日対応予定: App Store Connectの新しい年齢区分コンテンツ記述子"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでよりスマートな発見、深いエンゲージメント、ビジネス成長を実現する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの発表：AIと開発のためのVM対応環境",
+    "Device StreamingとAndroidスキルがAndroid CLIで利用可能に",
+    "InstagramダイレクトエンジニアがJetpack Composeを用いたAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "自分のやり方で構築：Android Studioで任意のAIエージェントを使用",
+    "適応型開発でGooglebookにアプリをリリース"
+  ],
+  "9to5mac": [
+    "ハンズオン：Baseus PicoGo AirはiPhone Duo向けの専用5K MagSafe充電器",
+    "インディアプリスポットライト：「Tunelapse」が通勤用に完璧に調整されたプレイリストを作成",
+    "強力なハードウェアを搭載しながら、Apple TVゲームが目立たない理由",
+    "iPhone Duoのキックスタンド問題を、かさばらずに解決する方法",
+    "Apple Payに「今買って後で払う」の新しい方法が追加される",
+    "Maticはロボット掃除機のiPhoneを開発、次の展開を発表",
+    "Apple Watchが12月の3つのアプリ登場でさらに進化",
+    "CarPlayにNowに2つの異なるClaudeアプリが登場",
+    "Apple @ Work：AIがAppleデバイス管理に他のあらゆることと同じ方法で導入される",
+    "Appleホリデー週末セール：AirPods Pro 3が100ドル割引、Silver (RED)が130ドル割引、MacBookが400ドル以上割引など15ドルからの商品も"
+  ],
+  "9to5google": [
+    "Gemini Liveのデザイン刷新により、リアルタイムで音声とテキストの両方で対話が可能に",
+    "Samsungがシリコンカーボン採用に続きGalaxyスマートフォンにより大容量バッテリーを搭載予定",
+    "GoogleがAndroid Autoベータ版を全員に公開、デザイン刷新がロールアウト中",
+    "Rokid Colorメガネが Meta Ray-Ban Display と Even Realities G2の最良の機能を組み合わせ",
+    "MagSafe アクセサリーは外れやすいが、このQuad Lock モバイルバッテリーがその問題を解決",
+    "iPhone Duoが折りたたみケースの問題を解決した可能性、Androidスマートフォンも対応してほしい",
+    "YouTube Music Now Playingのデザイン刷新がAndroidで歌詞用スプリットビューを追加",
+    "GoogleがAndroid Autoの刷新版使用に必要なアップデートを発表、ウィジェット機能はまだ",
+    "GoogleがPixel向けAndroid 17 QPR3 Beta 5.1をロールアウト中",
+    "Motorolaの次世代イヤホンには小型カメラが搭載される見通し"
+  ]
+}
