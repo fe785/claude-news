@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-14",
+  "hn": [
+    "M4 Mac向けLinux with Vulkan 1.4; M5ローンチ間近; Gravity Linuxリリース",
+    "GitHub Sponsorsは今なお数千ドルをオープンソース開発者に支払っていない",
+    "Canonicalを離職し、ナミビアでオープンソースソフトウェアをサポート予定",
+    "DeepSeek-v4.1-Flash-1214",
+    "SØPHIA AndroidアプリがWiFiとBluetoothを使用して覆面パトカーを検出可能",
+    "古代DNAは中世まで現代の犬種の痕跡を示さない",
+    "Google Antigravity CLIが25 MBのバックグラウンドタスクログを約3.5時間で287 GB書き込み",
+    "Show HN: ミラーとポータルでレーザーを導く論理パズルゲーム",
+    "Slatedb、EtcdのRust実装版",
+    "一般人向け暗号化 – 鍵、戦略、脅威に関する簡潔なプライマー",
+    "Advent of NT4",
+    "SQLiteのサイコロ操作",
+    "Soddyの六連円",
+    "Show HN: Clackety – Web用メカニカルキーボード音",
+    "Strudel Flow: フロー型音楽シーケンサー",
+    "HashiCorp HCP Terraformは週末後も依然ダウン中",
+    "Radio ga gaがスクリーンをアナログダイアルとe-inkディスプレイに置き換えるAIオーディオ向け",
+    "プログラマーがフォントについて信じている誤解 (2018)"
+  ],
+  "apple": [
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者を発表",
+    "アプリ、アプリ内課金、およびサブスクリプションの税金と価格の更新",
+    "macOSのデバイスコントロール、データアクセス、およびフルディスクアクセスの更新",
+    "Swift Student Challenge 2027の発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプションのリテンションメッセージが利用可能に",
+    "Siri AIがすべての開発者に向けて公開",
+    "最新ベータ版リリースで準備しましょう",
+    "近日対応: App Store Connectの新しい年齢区分コンテンツ記述子"
+  ],
+  "android": [
+    "Android Developers Blogが移転",
+    "Google Playでスマートな発見、より深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebookの Linux ターミナルプレビューの紹介：AI開発向けのVM支援環境",
+    "デバイスストリーミングとAndroidスキル - Android CLIで利用可能",
+    "Instagramダイレクトのエンジニアが、Jetpack Composeを使用したAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェンティックワークフロー",
+    "自分のやり方で構築：Android Studioで任意のAIエージェントを使用",
+    "適応型開発でGooglebookにアプリをリリース"
+  ],
+  "9to5mac": [
+    "Appleが来年3つの新しいMacBook Proモデルをリリース予定（報道）",
+    "AppleのUKキャンパスが顧客提供のオーナメントで点灯─あなたの作品を提出するチャンスはまだあります",
+    "Snapdragonチップ搭載のLenovoラップトップでmacOS 27をネイティブ実行するHackintosh",
+    "iPhone Duoが100万回の折りたたみを達成、スクリーンは新品同様の見た目と感触",
+    "9to5Mac Overtime 094：概念実証",
+    "iOS 28がiPhoneのマルチタスキングを刷新する可能性（報道）",
+    "Appleが複数のApple Watch再設計とwatchOSの「再考」を2027年に予定中：報道",
+    "Twelve South 2026年ホリデーセール最大60%オフ：Airfly Drive CarPlayアダプター、MagSafe充電器など",
+    "ハンズオン：Baseus PicoGo AirはiPhone Duo向けの専用5K MagSafe バッテリー",
+    "インディーアプリスポットライト：「Tunelapse」が通勤用に完璧にチューニングされたプレイリストを作成"
+  ],
+  "9to5google": [
+    "Android Auto の再設計は、少なくとも当面はウェザーカードを再び削除する可能性がある",
+    "LineageOS が Odin3 Portal と Retroid Pocket Duo の公式サポートを開始",
+    "更新版 512GB Galaxy S26 Ultra は $879 の破格値",
+    "Google Pixel をセットアップして1週間オフラインで過ごす方法",
+    "Gemini Live の再設計により、リアルタイムで音声と入力が可能に",
+    "Samsung、シリコンカーボン アップグレード後に Galaxy スマートフォンへの大容量バッテリー搭載を計画",
+    "Google が Android Auto のベータ版を全ユーザーに開放、再設計が展開中",
+    "Rokid Color メガネは Meta Ray-Ban Display と Even Realities G2 の最高のアイデアをチャネル化",
+    "MagSafe アクセサリーは取り外しが簡単すぎるが、この Quad Lock パワーバンクは改善しているようだ",
+    "iPhone Duo が折りたたみケースの問題を解決した可能性があり、Android スマートフォンも同様に対応することを期待する"
+  ]
+}
