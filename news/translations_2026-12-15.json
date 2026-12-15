@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "hn": [
+    "研究者がAppleからの返答がないままiOSのゼロデイ脆弱性を公開",
+    "ループエンジニアリングの原則",
+    "LLM時代におけるGo言語の貢献",
+    "最年長の野生鳥と信じられるWisdomがハワイの島で目撃される",
+    "ZRuby: Zigで実装されたRuby",
+    "ボストン郊外の容疑者逮捕後もフクロウの襲撃が継続",
+    "AnthropicおよびOpenAI SDKがGo バイナリのサイズを75MB増加させた",
+    "この重さは喜びを呼び起こさない",
+    "Fibmalloc、新しい最速の汎用メモリアロケータ",
+    "Perplexity: Agent APIのブラウザ",
+    "Sprites 2",
+    "Show HN: QR Torture Lab – 112個のシミュレートされたQRコードストレステスト",
+    "SoundSource 6.3と新しいmacOSの権限",
+    "HarnessKG: LLMコンテキストエンジニアリング向けハイパーグラフメモリの進化",
+    "Kyber – PostgresのライブクエリのためのOSSインデータベース反応性エンジン",
+    "Windowsが2つの新しいサブシステム NtBasicとTrustedAppをテスト中",
+    "OpenPilot 1.0",
+    "ガウス素数で鳥を発見、原点から16,658,629,816,256,936,467"
+  ],
+  "apple": [
+    "最新のベータリリースに備えましょう",
+    "グループ購入でサブスクリプションをスケーリング",
+    "アプリ置き換え機能で既存ユーザーを新しいアプリに移行",
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者発表",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格のアップデート",
+    "macOSのデバイスコントロールとデータアクセス、およびフルディスクアクセスのアップデート",
+    "Swift Student Challenge 2027開催発表",
+    "Hello Developer: 2026年11月",
+    "利用可能になりました: サブスクリプションの保持メッセージ"
+  ],
+  "android": [
+    "Android Developers Blogが移行します",
+    "Google Playでより賢い検出、深いエンゲージメント、ビジネス成長を推進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersにもたらす",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM対応環境",
+    "デバイスストリーミングとAndroidスキル - Android CLIで利用可能",
+    "InstagramダイレクトのエンジニアがJetpack ComposeでAIネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長推進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェントワークフロー",
+    "自分らしいやり方で構築：Android Studioで任意のAIエージェントを使用する",
+    "適応型開発でアプリをGooglebookにリリース"
+  ],
+  "9to5mac": [
+    "iOS 27.4がSiri AI音声カスタマイズをさらに多くのユーザーに拡大",
+    "iOS 27.4がSafariに新しい画像検索機能を追加",
+    "最初のmacOS Sequoia 15.8.5とmacOS Tahoe 26.7.5 RCがロールアウト開始",
+    "AppleがiPadOS 27.4、watchOS 27.4などのベータ1をリリース",
+    "AppleがmacOS 27.4ベータ1を開発者向けにリリース、期待できる内容を紹介",
+    "AppleがiOS 27.4の最初の開発者ベータをiPhone向けにリリース",
+    "iOS 27.3でApple Homeが2つの方法でアップグレード",
+    "Gemini for Macが Messages、Mail、その他のApple統合を取得、コンピュータ利用が無料化",
+    "OpenAIがDotmailを更新、ChatGPT Dotsが他のユーザーにメール送信可能に",
+    "セール: M5 MacBook Air $400オフ、AirPods Pro 3 $100オフ、公式Watchバンド、充電器など"
+  ],
+  "9to5google": [
+    "Google Fiのネットワーク切り替え機能がPixel 9以降で提供開始",
+    "本日のAndroidアプリのセール・無料配布: FrogBoy、Paper Mayhem、Overrogueなど",
+    "Lyria 4でハミング音声やボーカルサンプルから曲を開始可能、Google Flow Musicが刷新",
+    "Mac版Gemini、Messages、Mail、その他Apple統合に対応。コンピュータ使用が無料化",
+    "セール: Pixel Watch 5が170ドル割引、Sony 1000XM4Cが120ドル割引、Amazon Bee AIデバイスが52ドルから",
+    "新しいNVIDIA Shield TVが間もなく登場する可能性",
+    "新型Nest Wifi ProとGoogle Home Speakerの更新が提供開始【U: ファームウェアバージョン】",
+    "Batman Arkham Shadowの開発者が復帰し強化。Lumines Arise for Meta Questはその始まりに過ぎない",
+    "3モデルのGarmin時計が期間限定で200ドル以下に（その他複数モデルが250ドル）",
+    "Google Geminiエージェントが勝てる理由、それはすでにいたるところに存在すること"
+  ]
+}
