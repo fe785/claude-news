@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "hn": [
+    "研究者がAppleからの返答がないままiOSゼロデイを公開",
+    "OpenPilot 1.0",
+    "我々はオープンソースとオープンウェイトAIを保護するよう議会に要請する",
+    "Rtingsがテスト中にカンニングに使用されるテレビファームウェアにおける自社名を発見【動画】",
+    "Gemini Decision 2",
+    "教室での携帯電話の扱い方を解決した",
+    "プライバシーとセキュリティに関するお知らせ：Health100個人健康記録プライバシーポリシー",
+    "AI攻撃ツールがテクニカルデブトに対して追証請求を行っている",
+    "LLMを使った大幅に高速なロスレス圧縮",
+    "病院の閉鎖がより良い病院への患者転院により患者死亡率を低下させている",
+    "L[1/2]時間での楕円曲線離散対数",
+    "「放射線科医の訓練をやめよ」から10年、AIが全CT報告書の81～93%で失敗",
+    "2026年の世界的な暗号資産盗難の83%が北朝鮮によるもの、レポートが発表",
+    "ハリウッドの「最も殺された男」Al Leong、74歳で死去",
+    "「魔法のような」Shellの履歴：Atuin",
+    "WebGL 2のボリューメトリッククラウド、ブラウザでリアルタイム描画",
+    "数論の新しい成果",
+    "数学の神話：黄金比",
+    "Pwned Rewind：あなたのデータ侵害履歴をレビュー",
+    "蚊に刺されたくない？ビールをスキップして1人で寝よう"
+  ],
+  "apple": [
+    "最新のベータリリースに備える",
+    "Group Purchasesでサブスクリプションをスケーリング",
+    "App Replacementで現在のユーザーを新しいアプリに移行",
+    "Hello Developer: 2026年12月号",
+    "App Store Award受賞者発表",
+    "アプリ、アプリ内課金、サブスクリプションの税金と価格の更新",
+    "macOSのDevice ControlとData Access、およびFull Disk Accessへの更新",
+    "Swift Student Challenge 2027開催発表",
+    "Hello Developer: 2026年11月号",
+    "利用可能になりました: サブスクリプション向けリテンションメッセージ"
+  ],
+  "android": [
+    "Android Developers Blog が移転します",
+    "Google Play でのスマートな発見、より深いエンゲージメント、ビジネス成長を促進する新しい方法",
+    "最新のフロンティアモデルを Android 開発者に提供",
+    "Googlebook Linux Terminal Preview の紹介：AI と開発のための VM バックアップ環境",
+    "デバイスストリーミングと Android スキルが Android CLI で利用可能に",
+    "Instagram Direct のエンジニアが Jetpack Compose を使用した AI ネイティブ UI アーキテクチャを構築し、エージェントセッションあたりのトークンコストを 33% 削減",
+    "Google Play での成長促進：サブスクリプションの次の時代",
+    "インテリジェントな Android アプリを構築：アプリ内エージェンティックワークフロー",
+    "あなたのやり方で構築：Android Studio で任意の AI エージェントを選択して使用",
+    "適応型開発で Googlebook にアプリをリリース"
+  ],
+  "9to5mac": [
+    "The Weather Channelの新しいiPhoneアプリがフライト遅延の理由を教えてくれる",
+    "ChatGPTのSkydiveをiPhoneと連携させるクレバーな回避策",
+    "9to5Mac Daily: 2026年12月15日 – iOS 27.3が利用可能に、新機能はこちら",
+    "Magic Keyboard、Mouse、Trackpadが新しいファームウェアアップデートを取得",
+    "Spotifyがaudiobooks+を拡大、無制限リスニングカタログと新プランを追加",
+    "Appleの SF Symbolsライブラリを手書きで操作できるようになった",
+    "iOS 27.3がApple Notesに強力な新機能をもたらす",
+    "AnthropicがClaudeの作品を共有するExploreをローンチ、ユーザー名を確保[U]",
+    "Appleがクリエイティブアプリをショーケースする新しい『Creators Call』ビデオシリーズをローンチ",
+    "iOS 27.4 beta 1の新機能すべて"
+  ],
+  "9to5google": [
+    "Android 18 Betaの機能がサーバーサイドロールアウト開始：ロック画面アプリショートカット、通知バッジ",
+    "Fitbit Airは販売されないが、それでも数ドル節約できる方法がある",
+    "Meta Quest 3SและMeta Quest $25ギフトカードが最後にもう一度セール開始",
+    "Chrome 159 for Googlebookが11個の新機能と改善をもたらす",
+    "誰かがAndroid XRをHTC Viveヘッドセットに搭載、多くの疑問が生じている",
+    "Android Canary 2612がロールアウト、新しいカラーフィルター搭載",
+    "レビュー：AmazonのAlexa Tablet 11は優れた選択肢、特にセール中は最適",
+    "Google Fiネットワーク切り替えがPixel 9以降でロールアウト",
+    "本日のAndroidアプリセールと無料アプリ：FrogBoy、Paper Mayhem、Overrogueほか",
+    "Lyria 4ではハミングやボーカルサンプルで曲を開始可能、Google Flow Musicが再設計"
+  ]
+}
