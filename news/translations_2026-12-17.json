@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-17",
+  "hn": [
+    "アンナのアーカイブの終焉",
+    "あなたのiPhoneを所有する",
+    "Opensky – OpenAI Skydiveのオープンソース代替",
+    "MicronとAppleがアメリカ製メモリとのパートナーシップを拡大",
+    "AIが効果的な問題解決に関する数十年の研究を損なわせている",
+    "「許可しない」をタップしてもiOSのアプリがカメラにアクセスするのを止められない",
+    "Redisが侵害を確認：26の顧客データベースから8.4 MBのバックアップが盗まれた",
+    "Gemini Live 1とGemini Live Duplex 1",
+    "v4.20以降のすべてのカーネルにおけるLinux権限昇格",
+    "Windscribeがカナダを離れる",
+    "Show HN：80歳の私がAIで知恵の遊び場を作った",
+    "予定されているPHPの重要なセキュリティリリース",
+    "Muse Ember 1.1",
+    "PgBouncer 1.26.2がパスワード「MD5」でのログインを含む10個のCVEを修正",
+    "無能なアーティストのためのドット絵",
+    "記録されたカニの最大級の集合体の1つ [動画]",
+    "AlpögeとAnthropicの非科学的な行為を非難する",
+    "23,000年前にフランスに埋葬された女性がシベリアのDNAを運んでいた",
+    "FreeBSD 15.2 リリース"
+  ],
+  "apple": [
+    "最新のベータリリースに備える",
+    "Group Purchasesでサブスクリプションをスケーリングする",
+    "App Replacementで現在のユーザーを新しいアプリに移行する",
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者を発表",
+    "アプリ、アプリ内購入、サブスクリプションの税金と価格の更新",
+    "macOSのDevice ControlとData Access、およびFull Disk Accessの更新",
+    "Swift Student Challenge 2027を発表",
+    "Hello Developer: 2026年11月",
+    "サブスクリプション向けRetention messagesが利用可能に"
+  ],
+  "android": [
+    "Android Developers ブログが移転",
+    "Google Play でのスマートな発見、より深いエンゲージメント、ビジネス成長を促進する新しい方法",
+    "最新のフロンティアモデルを Android Developers にもたらす",
+    "Googlebook Linux Terminal Preview の紹介：AI と開発向けの VM バックアップ環境",
+    "Device Streaming と Android スキル - Android CLI で利用可能",
+    "Instagram Direct エンジニアが Jetpack Compose を使用した AI ネイティブ UI アーキテクチャを構築し、エージェントセッションあたりのトークンコストを 33% 削減",
+    "Google Play での成長促進：サブスクリプションの次の時代",
+    "インテリジェントな Android アプリを構築：アプリ内エージェンティックワークフロー",
+    "自分のやり方で構築：Android Studio で任意の AI エージェントを選択して使用",
+    "Googlebook にアプリをリリース：適応型開発を使用して"
+  ],
+  "9to5mac": [
+    "Gemini agentが4カ国で無料で広範に展開されている",
+    "Apple Arcadeがこれらのゲームでより充実 - iPhone、iPad、Mac、その他対応",
+    "9to5Mac Daily: 2026年12月16日 – iOS 27.4 beta 1の変更点など",
+    "iPadOS 27.3でカメラアプリを開く新しい理由が追加",
+    "このApple Podcastsの機能は別のポッドキャストアプリを使用していても便利",
+    "iOS 27.3には毎日のように使っている3つの新機能がある",
+    "EpicがAppleが主要な財務文書を保留していたことが裁判所命令のサンプリングで判明したと主張",
+    "PlexampがCarPlayに優れたApple Music機能をもたらす - 数年ぶりの大型アップデート",
+    "X Moneyが米国の無料アカウントにも拡大 - Apple Pay対応",
+    "ブラジルが新しいデジタルサービス税法に署名、App Store売上を対象"
+  ],
+  "9to5google": [
+    "Geminiエージェントが4か国で無料ロールアウトを広く開始",
+    "Android 17 QPR3 Betaがプロアクティブアシスタンスのプライバシートグルを追加",
+    "Android 17 QPR3 Beta 6がPixelにロールアウト開始",
+    "Googleが前回の音声モデルからたった14日後に改良版「Gemini Live 1」をローンチ",
+    "YouTube Musicが最終的にAI生成音楽の識別を可能にしたが、本当は完全に削除したいだけ",
+    "Gemini for Homeが簡潔な応答、より視覚的なNest Hubの回答、サンタを追加",
+    "週中のAndroidアプリディール&無料アプリ:Buster Carrot Town、Seabeard、Frame Agentなど",
+    "MuseがMeta AIメガネにようやくロールアウト、Meta AIが大幅にアップグレード",
+    "Moto Watch UltraがWear OSスマートウォッチのOnePlus規模のギャップを埋める、ある意味で",
+    "RayNeoの33gディスプレイスマートグラスがスマートウォッチのように機能、それが私が愛する理由です"
+  ]
+}
