@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "hn": [
+    "インターネットの友人たち",
+    "スマートフォンを自分のものにする",
+    "Bill C-22の可決は世代的過ちである",
+    "Mistral 5 NanoとFlash",
+    "Electronにさようなら：Rune上のネイティブデスクトップとウェブ",
+    "Claude推測",
+    "エプスタイン・ファイルの復元",
+    "xkcdの「インターネットの友人たち」についての思考",
+    "Google検索が30件の結果後にログインを強制",
+    "1Passwordの自動入力が名前、メール、カード番号の一部を漏露",
+    "Keycloakの認証回避・アカウント乗っ取り脆弱性",
+    "バーナムの10年計画でUK庶民院の廃止予定",
+    "Magnolia：ヨーロッパで運営される無料ポスト量子認証局",
+    "Gmailの「送信者として送信」機能はサードパーティアカウント対応を継続",
+    "NES向けBX3Dエンジン",
+    "数学黙示録トラッカー",
+    "Π1：物理的自律性の地平を拡大",
+    "マシンコードレベルでSignalのセキュリティを形式検証",
+    "あなたの街のHacker Newsコミュニティ"
+  ],
+  "apple": [
+    "最新のベータリリースに備えましょう",
+    "グループ購入でサブスクリプションをスケーリング",
+    "App Replacementで現在のユーザーを新しいアプリに移行",
+    "Hello Developer: 2026年12月",
+    "App Store Award受賞者発表",
+    "アプリ、アプリ内課金、およびサブスクリプションの税金と価格アップデート",
+    "macOSのDevice ControlとData Access、およびFull Disk Accessへの更新",
+    "Swift Student Challenge 2027発表",
+    "Hello Developer: 2026年11月",
+    "利用可能になりました: サブスクリプションの保持メッセージ"
+  ],
+  "android": [
+    "Android Developers Blogが移動します",
+    "Google Playでスマートな発見、より深いエンゲージメント、ビジネス成長を促進する新しい方法",
+    "最新のフロンティアモデルをAndroid Developersに導入",
+    "Googlebook Linux Terminal Previewの紹介：AIと開発向けVM基盤環境",
+    "デバイスストリーミングとAndroidスキル - Android CLIで利用可能",
+    "InstagramダイレクトエンジニアがJetpack Composeを使用したAI-ネイティブUIアーキテクチャを構築し、エージェントセッションあたりのトークンコストを33%削減",
+    "Google Playでの成長を促進：サブスクリプションの次の時代",
+    "インテリジェントなAndroidアプリを構築：アプリ内エージェンティックワークフロー",
+    "自分のやり方で構築：Android Studioで選択したAIエージェントを使用",
+    "適応型開発でGooglebookにアプリをローンチ"
+  ],
+  "9to5mac": [
+    "OpenAIが初のChatGPTアプリをApple Watchにロールアウト、Dotsサポート対応",
+    "9to5Mac Daily: 2026年12月17日 – Vision Proの次は？",
+    "Apple TVが過去最高の年を記録：見逃したかもしれないこと",
+    "WhatsAppがiPhoneアプリに公式ハリー・ポッターチャットテーマをもたらす",
+    "iOS 27.4の変更、Vision Proの在庫減少、Apple Home Collectionのハンズオン",
+    "iFixitが新しいiPad miniを分解、修理性の改善を発見",
+    "iPhone DuoがMKBHDの「Phone of the Year」賞を受賞",
+    "健康追跡をより役立つものにしたApple Watchの3つのテクニック",
+    "AppleがiPhone XS Maxは今やサポート終了と発表",
+    "iOS 27.3がiCloud+加入者に2つの新しい機能をもたらす"
+  ],
+  "9to5google": [
+    "Googlebook『Better Together』アップデートはAndroid通知同期とCast My Appsを改善",
+    "Android 18 Beta 2の新機能すべてを紹介【ギャラリー】",
+    "Android 18 Beta 2がPixelにロールアウト開始",
+    "この20ドルのNothing ANCイヤフォンディールは完璧なストッキング用フィラー",
+    "Googleはまもなく保護者と学校がSearch内のAIをブロック可能にする",
+    "AndroidおよびiOS上でGemini Liveの音声速度を加減速できるようになった",
+    "セール：Google Fitbit AirとFitbit Edgeが史上最安値、Belkin 25W Pixel/Galaxy UltraCharge Dock 43ドル、新型Kindle他",
+    "レビュー：Motorola MA2はワイヤレスAndroid Autoアダプタの\"定番\"をアップデート、だが十分か？",
+    "Fitbit AirとFitbit EdgeがGoogle StoreとAmazonで初割引",
+    "NVIDIAが噂するShield TV 2はデータセンターではなく一般ユーザー向けの珍しい製品"
+  ]
+}
